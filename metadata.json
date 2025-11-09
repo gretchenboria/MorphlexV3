@@ -1,0 +1,5 @@
+{
+  "name": "Google Morph",
+  "description": "An AI agent that uses a multimodal understanding of a codebase to automate SDK integrations and migrations. This app is the 'Brain' UI that connects to a local 'Hands' agent.",
+  "requestFramePermissions": []
+}
